@@ -96,6 +96,17 @@ The project uses historical Reliance Industries (RELIANCE.NS) daily price data t
 
 **Note:** These results come from different simulation runs and should not be directly compared. The out-of-sample test covers only 70 trading days, so the results are not sufficient to establish long-term strategy performance.
 
+## Visual Results
+
+### Performance Dashboard
+![Performance Dashboard](performance_dashboard.png)
+
+### Trade Analysis Dashboard
+![Trade Analysis Dashboard](trade_analysis_dashboard.png)
+
+### Training Equity Curve
+![Training Equity](training_equity.png)
+
 ## Project Structure
 
 ```text
